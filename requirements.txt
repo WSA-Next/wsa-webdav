@@ -1,0 +1,3 @@
+# WSA Embedded CPython WebDAV Server
+# No external Python dependencies required - uses only stdlib
+# Python 3.8+ compatible
