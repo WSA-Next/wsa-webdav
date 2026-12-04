@@ -2,6 +2,10 @@
 
 Thank you for your interest in contributing to WSA WebDev!
 
+## Community Policies
+
+Please read [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). For security-sensitive reports, follow [SECURITY.md](SECURITY.md) and do not use public issues.
+
 ## How to Contribute
 
 ### Reporting Bugs
