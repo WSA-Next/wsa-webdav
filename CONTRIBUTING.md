@@ -6,7 +6,7 @@ Thank you for your interest in contributing to WSA WebDev!
 
 ### Reporting Bugs
 
-1. Check [existing issues](https://github.com/WSA-Installer/wsa-webdav/issues) first
+1. Check [existing issues](https://github.com/WSA-Next/wsa-webdav/issues) first
 2. Open a new issue with:
    - Clear title and description
    - Steps to reproduce
@@ -15,7 +15,7 @@ Thank you for your interest in contributing to WSA WebDev!
 
 ### Suggesting Features
 
-1. Open a [feature request](https://github.com/WSA-Installer/wsa-webdav/issues/new?template=feature_request.yml)
+1. Open a [feature request](https://github.com/WSA-Next/wsa-webdav/issues/new?template=feature_request.yml)
 2. Describe the problem and proposed solution
 
 ### Pull Requests

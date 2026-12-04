@@ -42,9 +42,9 @@ The build script will:
 adb install output/app-release.apk
 ```
 
-### Using WSA Installer
+### Using WSA Next
 
-The WSA WebDev APK is automatically installed by WSA Installer when enabling file sharing.
+The WSA WebDev APK is automatically installed by WSA Next when enabling file sharing.
 
 ## Configure
 
@@ -81,4 +81,4 @@ adb shell su -c "sh /data/data/com.wsa.webdav/files/app.sh start"
 
 ## Mount as Windows Drive
 
-WSA Installer can automatically mount the WebDAV share as a Windows drive. See the [WSA Installer documentation](https://github.com/WSA-Installer/wsa-installer/blob/main/docs/webdav.md) for details.
+WSA Installer can automatically mount the WebDAV share as a Windows drive. See the [WSA Next documentation](https://github.com/WSA-Next/wsa-next/blob/main/docs/webdav.md) for details.

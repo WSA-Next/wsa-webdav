@@ -12,7 +12,7 @@ WSA WebDev supports root filesystem access via Magisk.
 
 ### 1. Install Magisk in WSA
 
-Follow the WSA Installer's Play Store installation process, which includes Magisk.
+Follow the WSA Next's Play Store installation process, which includes Magisk.
 
 ### 2. Grant Root Access
 
