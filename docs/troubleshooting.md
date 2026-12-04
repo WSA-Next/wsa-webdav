@@ -123,6 +123,6 @@ adb shell cat /sdcard/Android/data/com.wsa.webdav/files/health.json
 
 If your issue isn't covered:
 
-1. Check [GitHub Issues](https://github.com/WSA-Installer/wsa-webdav/issues)
-2. Open a new [Bug Report](https://github.com/WSA-Installer/wsa-webdav/issues/new?template=bug_report.yml)
+1. Check [GitHub Issues](https://github.com/WSA-Next/wsa-webdav/issues)
+2. Open a new [Bug Report](https://github.com/WSA-Next/wsa-webdav/issues/new?template=bug_report.yml)
 3. Include relevant logs and environment details
