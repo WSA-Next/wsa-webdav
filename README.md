@@ -11,7 +11,7 @@
 
 **Access your WSA file system from any browser — with root support, web file manager, and ADB control.**
 
-Part of the [WSA Installer](https://github.com/WSA-Installer) organization.
+Part of the [WSA Next](https://github.com/WSA-Installer) organization.
 
 </div>
 
@@ -148,5 +148,5 @@ This project is licensed under the MIT License — see [LICENSE](LICENSE) for de
 
 ## Acknowledgments
 
-- Part of the [WSA Installer](https://github.com/WSA-Installer) project
+- Part of the [WSA Next](https://github.com/WSA-Installer) project
 - Built by [AT Tech Zone](https://www.youtube.com/@AT_Tech_Zone)
